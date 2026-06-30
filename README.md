@@ -18,7 +18,8 @@ Apps you should have for and with your Android TV!
    - F-Droid: https://f-droid.org/packages/com.tasomaniac.openwith.floss
 
 5. **Dashboard** — for sideloaded apps, recents, etc.  
-   - Google Play: https://play.google.com/store/apps/details?id=com.samabox.dashboard&hl=en_US&gl=US
+   - Google Play: https://play.google.com/store/apps/details?id=com.samabox.dashboard&hl=en_US&gl=US  
+   - GitHub: https://github.com/MarshMeadow/Unofficial-Dashboard-Repo
 
 6. **Send files to TV**  
    - Site: https://sendfilestotv.app  
@@ -43,3 +44,11 @@ Apps you should have for and with your Android TV!
 11. **ViMusic**  
    - GitHub: https://github.com/vfsfitvnm/ViMusic  
    - F-Droid: https://f-droid.org/en/packages/it.vfsfitvnm.vimusic
+
+## Extras
+
+12. **Placeholder 1**
+
+13. **Placeholder 2**
+
+14. **Placeholder 3**
