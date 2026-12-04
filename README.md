@@ -2,6 +2,10 @@
 
 ---
 
+> **Backup/clone of [MarshMeadow/Android-TV-Apps](https://github.com/MarshMeadow/Android-TV-Apps)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # Android TV Apps + Resources
 
 Apps you should have for (and with) your Android TV, plus handy resources.
